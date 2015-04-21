@@ -29,6 +29,9 @@ TODO: discuss place matching for pre-nasals.
 ## Affricate place matching
 TODO: describe our handling of coronal affricates.
 
-## Labial, velar, and pharyngeal modifier letters `ʷ`, `ˠ` and `ˤ`
-- In PHOIBLE we do not use `U+0334 COMBINING TILDE OVERLAY`, which the IPA defines as "velarized or pharyngealized". For velarized articulations we use `U+02E0 MODIFIER LETTER SMALL GAMMA`, for pharyngealized we use `U+02E4 MODIFIER LETTER REVERSED GLOTTAL STOP`
+## Modifier letters `ʷ`, `ˠ` and `ˤ`
+- In PHOIBLE we do not use `U+0334 COMBINING TILDE OVERLAY`, which the IPA defines as "velarized or pharyngealized". For velarized articulations we use `U+02E0 MODIFIER LETTER SMALL GAMMA`, for pharyngealized we use `U+02E4 MODIFIER LETTER REVERSED GLOTTAL STOP`.
 - In PHOIBLE we use `U+02B7 MODIFIER LETTER SMALL W` for labialized articulations and `U+02E0 MODIFIER LETTER SMALL GAMMA` for velarized articulations. If a source describes a sound as "labio-velarized" we use both modifier letters together.
+
+# Ordering of diacritics and modifier letters
+TODO: describe our canonical ordering rules.
