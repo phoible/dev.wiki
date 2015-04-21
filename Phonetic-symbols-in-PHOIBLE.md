@@ -1,6 +1,6 @@
 In order to consistently represent all phonemes described in the doculects in PHOIBLE, several additions to the approved International Phonetic Alphabet (IPA) glyph set were needed. This page describes those additions. It also describes any idiosyncracies in our interpretation and usage of approved IPA glyphs.
 
-# Deviations from official IPA glyphs
+# Glyphs not part of official IPA
 
 ## Fortis
 TODO: describe use of combining vertical equals below
