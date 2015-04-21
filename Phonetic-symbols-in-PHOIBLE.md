@@ -1,6 +1,6 @@
 In order to consistently represent all phonemes described in the doculects in PHOIBLE, several additions to the approved International Phonetic Alphabet (IPA) glyph set were needed. This page describes those additions. It also describes any idiosyncracies in our interpretation and usage of approved IPA glyphs.
 
-# Deviations from the approved IPA glyph set
+# Deviations from official IPA glyphs
 
 ## Fortis
 TODO: describe use of combining vertical equals below
@@ -12,7 +12,10 @@ TODO: describe use of double bang.
 The frictionalized diacritic `U+0353 COMBINING X BELOW` is used in PHOIBLE to represent these types of sounds:
 - Click consonants where the release of the anterior closure involves an ingressive "sucking" sound similar to a fricative. In such cases the diacritic is placed on the click glyph, not on the glyph indicating the posterior closure location. Example: `kǀ͓ʰ`
 
-# Atypical usage of approved IPA glyphs
+## Superscript glottal stop
+TODO: describe issues surrounding (pre)glottalization and creaky voicing
+
+# Atypical use of official IPA glyphs
 
 ## Affricate place matching
 TODO: describe our handling of coronal affricates.
