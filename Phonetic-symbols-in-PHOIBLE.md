@@ -8,8 +8,8 @@ TODO: describe use of combining vertical equals below
 ## Non-sibilant fricatives
 TODO: describe use of combining equals sign below `U+0347`
 
-## Retroflex clicks
-TODO: describe use of double bang.
+## Retroflex clicks `‼`
+TODO: describe use of `U+203C DOUBLE EXCLAMATION MARK`.
 
 ## Frictionalized diacritic ` ͓`
 The frictionalized diacritic `U+0353 COMBINING X BELOW` is used in PHOIBLE to represent these types of sounds:
