@@ -1,9 +1,12 @@
-In order to consistently represent all phonemes described in the doculects in PHOIBLE, several additions to the approved International Phonetic Alphabet (IPA) glyph set were needed. This page describes those additions. It also describes any idiosyncracies in our interpretation and usage of approved IPA glyphs.
+In order to consistently represent all phonemes described in the doculects in PHOIBLE, several additions to the approved International Phonetic Alphabet (IPA) glyph set were needed. This page describes those additions. It also describes any idiosyncracies in our interpretation and usage of approved IPA glyphs. When we say "official IPA" we are referring to [the 2005 update of the full chart](https://www.internationalphoneticassociation.org/content/full-ipa-chart).
 
 # Glyphs not part of official IPA
 
 ## Fortis
 TODO: describe use of combining vertical equals below
+
+## Non-sibilant fricatives
+TODO: describe use of combining equals sign below `U+0347`
 
 ## Retroflex clicks
 TODO: describe use of double bang.
@@ -16,6 +19,12 @@ The frictionalized diacritic `U+0353 COMBINING X BELOW` is used in PHOIBLE to re
 TODO: describe issues surrounding (pre)glottalization and creaky voicing
 
 # Atypical use of official IPA glyphs
+
+## Diphthongs
+TODO: describe using i/u instead of j/w, and the use of the non-syllabic marker. Discuss why (keeps feature vectors clean).
+
+## Prenasalization place matching
+TODO: discuss place matching for pre-nasals.
 
 ## Affricate place matching
 TODO: describe our handling of coronal affricates.
