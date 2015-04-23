@@ -14,7 +14,7 @@ TODO: describe use of `U+203C DOUBLE EXCLAMATION MARK`.
 
 ## Frictionalized diacritic ` ͓`
 The frictionalized diacritic `U+0353 COMBINING X BELOW` is used in PHOIBLE to represent these types of sounds:
-- Click consonants where the release of the anterior closure involves an ingressive "sucking" sound similar to a fricative. In such cases the diacritic is placed on the click glyph, not on the glyph indicating the posterior closure location. Example: `kǀ͓ʰ`
+- Click consonants where the release of the anterior closure involves an ingressive "sucking" sound similar to a fricative. In such cases the diacritic is placed on the click glyph, not on the glyph indicating the posterior closure location. Example: `kǃ͓h`
 
 ## Superscript glottal stop
 TODO: describe issues surrounding (pre)glottalization and creaky voicing
