@@ -1,11 +1,12 @@
 In order to consistently represent all phonemes described in the doculects in PHOIBLE, several additions to the approved International Phonetic Alphabet (IPA) glyph set were needed. This page describes those additions. It also describes any idiosyncracies in our interpretation and usage of approved IPA glyphs. When we say "official IPA" we are referring to [the 2005 update of the full chart](https://www.internationalphoneticassociation.org/content/full-ipa-chart).
 
 # Glyphs not part of official IPA
+Note: the isolated diacritics below are rendered with a preceding `U+00A0 NO-BREAK SPACE` so that they look nice and are easier to see. Beware of this if you try to copy-paste those characters.
 
-## Fortis `͈`
+## Fortis ` ͈`
 TODO: describe use of `U+0348 COMBINING DOUBLE VERTICAL LINE BELOW`
 
-## Non-sibilant fricatives `͇`
+## Non-sibilant fricatives ` ͇`
 TODO: describe use of `U+0347 COMBINING EQUALS SIGN BELOW`
 
 ## Retroflex clicks `‼`
