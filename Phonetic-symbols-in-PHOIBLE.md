@@ -2,11 +2,11 @@ In order to consistently represent all phonemes described in the doculects in PH
 
 # Glyphs not part of official IPA
 
-## Fortis
-TODO: describe use of combining vertical equals below
+## Fortis `͈`
+TODO: describe use of `U+0348 COMBINING DOUBLE VERTICAL LINE BELOW`
 
-## Non-sibilant fricatives
-TODO: describe use of combining equals sign below `U+0347`
+## Non-sibilant fricatives `͇`
+TODO: describe use of `U+0347 COMBINING EQUALS SIGN BELOW`
 
 ## Retroflex clicks `‼`
 TODO: describe use of `U+203C DOUBLE EXCLAMATION MARK`.
