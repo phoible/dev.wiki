@@ -8,4 +8,6 @@
 ### Steve
 - review JIPA spreadsheet in detail
 - assess oceania / stedt / australia
+- knock out issues
+- final pass through old google code issues
 
