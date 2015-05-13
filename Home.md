@@ -72,3 +72,4 @@ It might be overkill to have so many separate repos (e.g., one just for bibliogr
     - data (link to the phoible-data repo as a submodule)
     - mappings (or "tables"; for mapping our IDs to glottocodes, other identifiers?)
 - roible (or "phoibler", R package of useful scripts, to be created later)
+- pubs (or "publications" or whatever)
