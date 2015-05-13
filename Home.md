@@ -19,6 +19,7 @@ New repository (or possibly renaming of existing repository, not sure which is e
 ## github.com/phoible/bib
 New repository, to include:
 - bibliographic info
+- mapping tables from our IDs to glottocodes?
 
 ## github.com/phoible/pub
 New repository for presentations / papers / notebooks.
@@ -40,6 +41,7 @@ This would be the home of an R package for PHOIBLE, if we ever built one.  Other
 If we ever make a python package. Other possible names "pyble" (sounds like bible!), "phyble", "pyhoible", "pyoible", "phoibley", "phoiblepy", "pyphoib" (sounds like typhoid!) and "boiga" -- a type of snake (like python) that vaguely sounds like "phoible". I don't like any of these names very much, to be honest, but making a python package is low on the priority list at the moment anyway so maybe it doesn't matter.
 
 # Notes
+## About names
 The repo names above are open to debate. Ideally I would like to come up with names that each start with a different letter so that command-line tab completion is as simple as possible, since our local clones of these repos will likely all live side-by-side in the same folder. It is of course always possible to rename them, but IMO it's just easier (i.e., for relative paths when writing code) if your local folder tree matches mine, and they both match the remote repo, so I'd like to avoid renaming folders, while still getting efficient tab-completion.  Some naming ideas:
 
 - data, dev, bib, pub, plus either "script" or "roible + pyphoib"
@@ -58,3 +60,15 @@ The repo names above are open to debate. Ideally I would like to come up with na
     - this one is probably nicest from an end-user perspective, because they'll probably end up with just one or two ("phoible-data", and either "phoible" for scripts or installing "roible" through R into the R library).
     - this one is most annoying from a developer perspective: extra typing, extra tabbing, less visually distinct names in the filesystem.
 
+## About sprawl
+It might be overkill to have so many separate repos (e.g., one just for bibliographic info). A more minimal set of repos might look like this:
+
+- phoible-data (either static data dumps or a data-only R package)
+- phoible-dev (with subfolders):
+    - aggregation
+    - feature-reduction
+    - tests
+    - raw-data (subfolders ph, gm, spa, etc)
+    - data (link to the phoible-data repo as a submodule)
+    - mappings (or "tables"; for mapping our IDs to glottocodes, other identifiers?)
+- roible (or "phoibler", R package of useful scripts, to be created later)
